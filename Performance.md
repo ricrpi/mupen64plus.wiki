@@ -14,7 +14,7 @@ To get the best performance you should do the following:
 ### Video
 
 1. The video-gles2n64 plugin is the fastest so use it if it works with the ROM you want to play.
-2. Modify mupen64plus.cfg as detailed [on the Game Compatibility List page](/ricrpi/mupen64plus-rpi/wiki/Game-Compatibility-List)
+2. Modify mupen64plus.cfg as detailed [on the Game Compatibility List page](/ricrpi/mupen64plus/wiki/Game-Compatibility-List)
 
 ### Audio
 

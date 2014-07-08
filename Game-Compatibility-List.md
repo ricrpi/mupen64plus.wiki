@@ -6,7 +6,14 @@
         <th>Audio Plugin</th>
         <th>Special Configuration</th>
         <th>Comments</th>
-    <tr>
+<tr>
+        <td>Diddy Kong Racing</th>
+        <td>?</th>
+        <td>gles2n64</th>
+        <td>sdl</th>
+        <td>Working as of 7/8/14</th>
+        <td>:-)</th>
+<tr>
         <td>Diddy Kong Racing</th>
         <td>?</th>
         <td>gles2rice</th>

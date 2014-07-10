@@ -7,6 +7,13 @@
         <th>Special Configuration</th>
         <th>Comments</th>
 <tr>
+        <td>1080 Snowboarding</th>
+        <td>5C997613</th>
+        <td>gles2rice</th>
+        <td>sdl</th>
+        <td></th>
+        <td>:-( Loads but does not work</th>
+<tr>
         <td>Diddy Kong Racing</th>
         <td>61888D03</th>
         <td>gles2n64</th>

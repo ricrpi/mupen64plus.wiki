@@ -35,6 +35,13 @@
         <td></th>
         <td>gles2n64 plug-in does not work and will stop GLES from functioning until the pi is rebooted</th>
     <tr>
+        <td>Mario Kart 64</td>
+        <td>?</td>
+        <td>gles2n64</td>
+        <td>sdl</td>
+        <td></td>
+        <td>:-)</td>
+    <tr>
         <td>Mega Man 64</td>
         <td>AC1C0969</td>
         <td>gles2rice</td>

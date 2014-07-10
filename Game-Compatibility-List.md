@@ -84,6 +84,13 @@
         <td>ignore offscreen rendering=0, update mode=1</th>
         <td>:-)</th>
     <tr>
+        <td>Tom Clancy's Rainbow Six</th>
+        <td>B185A74D</th>
+        <td>gles2n64</th>
+        <td>sdl</th>
+        <td> update mode=1</th>
+        <td>:-\ Works and playable but very slow.</th>
+    <tr>
         <td>Template</th>
         <td>Rom MD5 Last 8 Digits</th>
         <td>Video Plugin</th>

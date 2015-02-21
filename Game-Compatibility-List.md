@@ -30,9 +30,11 @@
     <tr>
         <td>Legend of Zelda: Majora's Mask</th>
         <td>?</th>
-        <td>[vanilla rice](https://github.com/mupen64plus/mupen64plus-video-rice) 
-with NEON=1 VC=1</th>
-        <td>?</th>
+        <td>
+        <p><a href="https://github.com/mupen64plus/mupen64plus-video-rice">vanilla rice</a></p>
+        <p>NEON=1 VC=1</p>
+        </th>
+        <td></th>
         <td>ScreenUpdateSetting = 7</th>
         <td>Working on Raspberry Pi 2</th>
     <tr>
